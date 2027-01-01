@@ -10,7 +10,7 @@ Pure Go framework logic (tensors, autograd, nn modules, optimizers) with Apple's
 
 | | |
 |---|---|
-| Who uses it | [go-knowledge-gate](https://github.com/vinq1911/go-knowledge-gate) and [fragmind-pigeon](https://github.com/vinq1911/fragmind-pigeon), as a Go library |
+| Who uses it | [fragmind-pigeon](https://github.com/vinq1911/fragmind-pigeon) and other Go programs, as a Go library |
 | When | When those are built and run |
 | Where it runs | Inside the program that uses it |
 
