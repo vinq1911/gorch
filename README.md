@@ -6,6 +6,18 @@ Pure Go framework logic (tensors, autograd, nn modules, optimizers) with Apple's
 
 **Loads pretrained GPT-2 and generates coherent text at 40 tokens/second on M4.**
 
+## Who uses it and where
+
+| | |
+|---|---|
+| Who uses it | [go-knowledge-gate](https://github.com/vinq1911/go-knowledge-gate) and [fragmind-pigeon](https://github.com/vinq1911/fragmind-pigeon), as a Go library |
+| When | When those are built and run |
+| Where it runs | Inside the program that uses it |
+
+**What a push, a merge and a tag start:** every push to `main` and every pull request only runs the checks. Others take a new version when their `go.mod` is changed.
+
+**Looked after by:** Evil Unicorn.
+
 ## Highlights
 
 - **GPT-2 inference** — load pretrained weights from HuggingFace safetensors, generate text with temperature/top-k sampling. **Streaming loader** drops ~622 MB peak transient RSS on a 622 MB safetensors file.
